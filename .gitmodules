@@ -1,0 +1,3 @@
+[submodule "inference-opt"]
+	path = inference-opt
+	url = git@github.com:VectorInstitute/helix-inference-opt.git
