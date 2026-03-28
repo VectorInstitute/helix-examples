@@ -1,3 +1,6 @@
 [submodule "inference-opt"]
 	path = inference-opt
 	url = git@github.com:VectorInstitute/helix-inference-opt.git
+[submodule "nanolm"]
+	path = nanolm
+	url = git@github.com:VectorInstitute/helix-nanolm.git

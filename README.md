@@ -11,6 +11,7 @@ history is the research trail. `experiments.tsv` is the proof.
 | Helix | Domain | Optimizes |
 |---|---|---|
 | [helix-inference-opt](https://github.com/VectorInstitute/helix-inference-opt) | AI/ML | LLM inference throughput (`tokens_per_sec`) on WikiText-2 |
+| [helix-nanolm](https://github.com/VectorInstitute/helix-nanolm) | AI/ML | GPT pretraining quality (`val_bpb`) within a fixed 5-minute budget |
 
 ## Quickstart
 
